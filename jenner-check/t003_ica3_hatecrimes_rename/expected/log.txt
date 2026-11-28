@@ -1,0 +1,47 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* ICA 3 (Liz Davis): name the unnamed columns of the hate-crimes data. The tab-separated import is replaced by a small inline sample with the columns PROC IMPORT creates when GETNAMES=NO (var1-var11); the DATA step and PROC PRINT are as written. */
+4          DATA hatecrimes;
+5          	INPUT var1 :$14. var2-var11;
+6          	DATALINES;
+13         ;
+14         RUN;
+NOTE: DATA WORK.HATECRIMES
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: The data set WORK.HATECRIMES has 6 observations and 11 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+15
+16         data mycrimes;
+17             SET hatecrimes;
+18             RENAME  var1 = state
+19                     var2 = med_inc
+20                     var3 = unemp
+21                     var4 = pop_metro
+22                     var5 = pop_hs
+23                     var6 = non_citizen
+24                     var7 = white_poverty
+25                     var8 = non_white
+26                     var9 = vote_trump
+27                     var10 = hate_crimes_per_100k
+28                     var11 = avg_hatecrimes_per_100k;
+29         run;
+NOTE: DATA WORK.MYCRIMES
+
+
+NOTE: There were 6 observations read from the data set WORK.HATECRIMES.
+NOTE: The data set WORK.MYCRIMES has 6 observations and 11 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+30
+31         * Print the data with labels;
+32         PROC PRINT DATA = mycrimes;
+33         RUN;
+NOTE: PROC PRINT data=WORK.MYCRIMES
+
+NOTE: PROC PRINT completed: 6 observations printed, 11 variables

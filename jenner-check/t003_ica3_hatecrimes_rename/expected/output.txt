@@ -1,0 +1,14 @@
+                                                   The Jenner System             13:57 Saturday, November 28, 2026     1
+
+                                                                                                  hate_
+                                                                                                 crimes_        avg_
+                       med_              pop_    pop_      non_      white_     non_    vote_      per_     hatecrimes_
+ Obs    state          inc     unemp    metro     hs     citizen    poverty    white    trump      100k       per_100k
+
+  1     Alabama       42278    0.060     0.64    0.82      0.02       0.12      0.35     0.63      0.12         0.04
+  2     Alaska        67629    0.064     0.63    0.91      0.04       0.06      0.42     0.53      0.19         0.07
+  3     Arizona       49254    0.063     0.90    0.84      0.10       0.09      0.49     0.50      0.11         0.03
+  4     Arkansas      44922    0.052     0.69    0.81      0.04       0.12      0.26     0.60      0.07         0.02
+  5     California    60487    0.059     0.97    0.81      0.14       0.09      0.61     0.33      0.29         0.10
+  6     Colorado      60940    0.040     0.80    0.89      0.03       0.07      0.31     0.44      0.18         0.09
+

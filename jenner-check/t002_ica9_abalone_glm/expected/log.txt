@@ -1,0 +1,69 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* ICA 9 (Jake Mavrides): simple and multiple regressions on abalone. The abalone.csv download is replaced by a small inline sample with the same column names; the four PROC GLM steps are as written */
+4          DATA WORK.sdata;
+5          	INPUT Length Diameter Height WholeWeight;
+6          	DATALINES;
+27         ;
+28         RUN;
+NOTE: DATA WORK.SDATA
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: The data set WORK.SDATA has 20 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+29
+30         * Step 3:;
+31         PROC GLM DATA=WORK.sdata PLOTS=ALL;
+32         	MODEL WholeWeight = Length/CLPARM /*CLM*/;
+33         RUN;
+34         quit;
+NOTE: PROC GLM data=WORK.SDATA
+
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+35
+36         * Step 4:;
+37         PROC GLM DATA=WORK.sdata PLOTS=ALL;
+38         	MODEL WholeWeight = Height/CLPARM /*CLM*/;
+39         RUN;
+40         quit;
+NOTE: PROC GLM data=WORK.SDATA
+
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+41
+42         * Step 5:;
+43         PROC GLM DATA=WORK.sdata PLOTS=ALL;
+44         	MODEL WholeWeight = Height Length/CLPARM /*CLM*/;
+45         RUN;
+46         quit;
+NOTE: PROC GLM data=WORK.SDATA
+
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+47
+48         * Step 6:;
+49         PROC GLM DATA=WORK.sdata PLOTS=ALL;
+50         	MODEL WholeWeight = Length Height*Length/CLPARM /*CLM*/;
+51         RUN;
+52         quit;
+NOTE: PROC GLM data=WORK.SDATA
+
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: ODS plot written: ./ods_output/glm_fitplot.svg
+NOTE: ODS plot written: ./ods_output/glm_diagnostics.svg
+NOTE: ODS plot written: ./ods_output/glm_residualplots.svg
+NOTE: ODS plot written: ./ods_output/glm_fitplot1.svg
+NOTE: ODS plot written: ./ods_output/glm_diagnostics1.svg
+NOTE: ODS plot written: ./ods_output/glm_residualplots1.svg
+NOTE: ODS plot written: ./ods_output/glm_contourfit.svg
+NOTE: ODS plot written: ./ods_output/glm_diagnostics2.svg
+NOTE: ODS plot written: ./ods_output/glm_residualplots2.svg
+NOTE: ODS plot written: ./ods_output/glm_contourfit1.svg
+NOTE: ODS plot written: ./ods_output/glm_diagnostics3.svg
+NOTE: ODS plot written: ./ods_output/glm_residualplots3.svg

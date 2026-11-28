@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-11-28T14:00:00Z",
+  "_captured_run_id": "r_0fa8c5871fd749428759be3688e5908c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.MYCRIMES has 6 observations and 11 variables.",
+    "NOTE: PROC PRINT completed: 6 observations printed, 11 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

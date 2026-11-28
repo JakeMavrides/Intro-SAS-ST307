@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_ica9_abalone_glm",
+  "source_file": "ICAs/ICA 9.sas",
+  "source_blob_sha": "fdd56d15a2348de3aa02a18e088430f3b7a07aba",
+  "source_commit": "ffbcf3779cc2820cb8268ba37c09384d3a8aa990",
+  "notes": "ICA 9: four PROC GLM models of WholeWeight; the abalone.csv URL import replaced by inline stand-in data"
+}
