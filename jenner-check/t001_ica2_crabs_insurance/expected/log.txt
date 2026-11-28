@@ -1,0 +1,54 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* ICA 2 (Jake Mavrides): crabs and insurance summaries. The two PROC IMPORT steps read files that are not in the repo, so small stand-in datasets with the same column names are built inline instead */
+4          DATA WORK.crabs;
+5          	INPUT color spine @@;
+6          	DATALINES;
+9          ;
+10         RUN;
+NOTE: DATA WORK.CRABS
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: The data set WORK.CRABS has 23 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+11
+12         PROC CONTENTS DATA=WORK.crabs;
+13         RUN;
+NOTE: PROC CONTENTS data=WORK.CRABS
+
+14
+15         DATA WORK.insurance;
+16         	INPUT age sex $ bmi children smoker $ region $ charges;
+17         	DATALINES;
+34         ;
+35         RUN;
+NOTE: DATA WORK.INSURANCE
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: The data set WORK.INSURANCE has 16 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+36
+37         PROC CONTENTS DATA=WORK.insurance;
+38         RUN;
+NOTE: PROC CONTENTS data=WORK.INSURANCE
+
+39
+40         *Print out summary statistics about the crabs data;
+41         PROC FREQ DATA = crabs;
+42         TABLES color*spine;
+43         RUN;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+44
+45         *Print out summary statistics about the insurance data;
+46         PROC UNIVARIATE DATA = insurance;
+47         VAR AGE BMI Children;
+48         RUN;
+NOTE: PROC UNIVARIATE

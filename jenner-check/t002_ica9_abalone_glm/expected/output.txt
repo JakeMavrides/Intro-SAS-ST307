@@ -1,0 +1,146 @@
+                                                   The Jenner System             13:57 Saturday, November 28, 2026     1
+
+                                                   The GLM Procedure
+
+                                         Number of Observations Read        20
+                                         Number of Observations Used        20
+
+                                                   The GLM Procedure
+                                            Dependent Variable: WholeWeight                      
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   1      0.65280440   0.65280440    168.13    <.0001
+                       Error                  18      0.06988735   0.00388263                    
+                       Corrected Total        19      0.72269175                                 
+
+                                    R-Square  Coeff Var  Root MSE  WholeWeight Mean
+                                    --------  ---------  --------  ----------------
+                                    0.903296   12.22379  0.062311          0.509750
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            Length           1  0.65280440   0.65280440    168.13    <.0001
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Length           1   0.65280440   0.65280440    168.13    <.0001
+
+                                                  Parameter Estimates                                       
+
+            Parameter      Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits              
+            ---------  ------------  --------------  --------  --------  ---------------------  ------------
+            Intercept  -0.728502698      0.09650613     -7.55    <.0001           -0.931254554  -0.525750841
+            Length      2.694782802      0.20782380     12.97    <.0001            2.258161206   3.131404398
+
+                                                   The Jenner System             13:57 Saturday, November 28, 2026     2
+
+                                                   The GLM Procedure
+
+                                         Number of Observations Read        20
+                                         Number of Observations Used        20
+
+                                                   The GLM Procedure
+                                            Dependent Variable: WholeWeight                      
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   1      0.58835106   0.58835106     78.83    <.0001
+                       Error                  18      0.13434069   0.00746337                    
+                       Corrected Total        19      0.72269175                                 
+
+                                    R-Square  Coeff Var  Root MSE  WholeWeight Mean
+                                    --------  ---------  --------  ----------------
+                                    0.814111   16.94768  0.086391          0.509750
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            Height           1  0.58835106   0.58835106     78.83    <.0001
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Height           1   0.58835106   0.58835106     78.83    <.0001
+
+                                                  Parameter Estimates                                       
+
+            Parameter      Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits              
+            ---------  ------------  --------------  --------  --------  ---------------------  ------------
+            Intercept  -0.338233728      0.09744138     -3.47    0.0027           -0.542950462  -0.133516994
+            Height      7.389836408      0.83230803      8.88    <.0001            5.641222129   9.138450686
+
+                                                   The Jenner System             13:57 Saturday, November 28, 2026     3
+
+                                                   The GLM Procedure
+
+                                         Number of Observations Read        20
+                                         Number of Observations Used        20
+
+                                                   The GLM Procedure
+                                            Dependent Variable: WholeWeight                      
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   2      0.66211387   0.33105693     92.90    <.0001
+                       Error                  17      0.06057788   0.00356340                    
+                       Corrected Total        19      0.72269175                                 
+
+                                    R-Square  Coeff Var  Root MSE  WholeWeight Mean
+                                    --------  ---------  --------  ----------------
+                                    0.916177   11.71050  0.059694          0.509750
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            Height           1  0.58835106   0.58835106    165.11    <.0001
+                            Length           1  0.07376280   0.07376280     20.70    0.0003
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Height           1   0.00930947   0.00930947      2.61    0.1244
+                            Length           1   0.07376280   0.07376280     20.70    0.0003
+
+                                                  Parameter Estimates                                       
+
+            Parameter      Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits              
+            ---------  ------------  --------------  --------  --------  ---------------------  ------------
+            Intercept  -0.670092646      0.09926534     -6.75    <.0001           -0.879524216  -0.460661076
+            Height      2.097414195      1.29764018      1.62    0.1244           -0.640367262   4.835195652
+            Length      2.043883280      0.44923125      4.55    0.0003            1.096088187   2.991678374
+
+                                                   The Jenner System             13:57 Saturday, November 28, 2026     4
+
+                                                   The GLM Procedure
+
+                                         Number of Observations Read        20
+                                         Number of Observations Used        20
+
+                                                   The GLM Procedure
+                                            Dependent Variable: WholeWeight                      
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   2      0.66673535   0.33336768    101.28    <.0001
+                       Error                  17      0.05595640   0.00329155                    
+                       Corrected Total        19      0.72269175                                 
+
+                                    R-Square  Coeff Var  Root MSE  WholeWeight Mean
+                                    --------  ---------  --------  ----------------
+                                    0.922572   11.25494  0.057372          0.509750
+
+                          Source               DF   Type I SS  Mean Square   F Value    Pr > F
+                          -------------  --------  ----------  -----------  --------  --------
+                          Length                1  0.65280440   0.65280440    198.33    <.0001
+                          Height*Length         1  0.01393095   0.01393095      4.23    0.0553
+
+                         Source               DF  Type III SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         Length                1   0.01757624   0.01757624      5.34    0.0337
+                         Height*Length         1   0.01393095   0.01393095      4.23    0.0553
+
+                                                  Parameter Estimates                                         
+
+          Parameter          Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits              
+          -------------  ------------  --------------  --------  --------  ---------------------  ------------
+          Intercept      -0.426991230      0.17139212     -2.49    0.0234           -0.788597001  -0.065385459
+          Length          1.457940941      0.63092439      2.31    0.0337            0.126806837   2.789075045
+          Height*Length   4.929878836      2.39632776      2.06    0.0553           -0.125930802   9.985688473
+

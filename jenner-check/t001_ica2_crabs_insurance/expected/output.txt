@@ -1,0 +1,276 @@
+                                                   The Jenner System             13:57 Saturday, November 28, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.CRABS             Observations          23
+                          Member Type          DATA                   Variables             2
+                          Engine               PARQUET                Indexes               0
+                          Created              11/28/2026 13:57:41    Deleted Observations  0
+                          Last Modified        11/28/2026 13:57:41    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                           Engine/Host Dependent Information
+
+Filename           /tmp/work/r_8a614d5da1764a1bb05e5342247a330c/work/e4f6b527-1329-4e3e-be76-1818d09d7c17/crabs.parquet
+Inode Number       908753
+Access Permission  rw-r--r--
+File Size (bytes)  1539
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                              #    Variable    Type    Len
+
+                                              1    color       Num       8
+                                              2    spine       Num       8
+
+                                                   The Jenner System             13:57 Saturday, November 28, 2026     2
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.INSURANCE         Observations          16
+                          Member Type          DATA                   Variables             7
+                          Engine               PARQUET                Indexes               0
+                          Created              11/28/2026 13:57:41    Deleted Observations  0
+                          Last Modified        11/28/2026 13:57:41    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                             Engine/Host Dependent Information
+
+Filename           /tmp/work/r_8a614d5da1764a1bb05e5342247a330c/work/e4f6b527-1329-4e3e-be76-1818d09d7c17/insurance.parquet
+Inode Number       908754
+Access Permission  rw-r--r--
+File Size (bytes)  4913
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                              #    Variable    Type    Len
+
+                                              1    age         Num       8
+                                              3    bmi         Num       8
+                                              7    charges     Num       8
+                                              4    children    Num       8
+                                              6    region      Char      8
+                                              2    sex         Char      8
+                                              5    smoker      Char      8
+
+                                                   The Jenner System             13:57 Saturday, November 28, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                Table of color by spine
+
+                                      color     spine
+
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |       1|       2|       3|  Total
+                                      ---------+--------+--------+--------+
+                                             1 |      2 |      2 |      2 |      6
+                                               |   8.70 |   8.70 |   8.70 |  26.09
+                                               |  33.33 |  33.33 |  33.33 |
+                                               |  28.57 |  33.33 |  20.00 |
+                                      ---------+--------+--------+--------+
+                                             2 |      3 |      3 |      4 |     10
+                                               |  13.04 |  13.04 |  17.39 |  43.48
+                                               |  30.00 |  30.00 |  40.00 |
+                                               |  42.86 |  50.00 |  40.00 |
+                                      ---------+--------+--------+--------+
+                                             3 |      2 |      1 |      4 |      7
+                                               |   8.70 |   4.35 |  17.39 |  30.43
+                                               |  28.57 |  14.29 |  57.14 |
+                                               |  28.57 |  16.67 |  40.00 |
+                                      ---------+--------+--------+--------+
+                                      Total           7        6       10       23
+                                                  30.43    26.09    43.48   100.00
+
+                                                   The Jenner System             13:57 Saturday, November 28, 2026     4
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  age
+
+                                                        Moments
+
+                            N                          16    Sum Weights                 16
+                            Mean                  34.5625    Sum Observations           553
+                            Std Deviation      14.3942986    Variance            207.195833
+                            Skewness            0.8483823    Kurtosis            -0.3715566
+                            Uncorrected SS          22221    Corrected SS         3107.9375
+                            Coeff Variation     41.647157    Std Error Mean      3.59857466
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     34.56250     Std Deviation           14.39430
+                                 Median   31.50000     Variance               207.19583
+                                 Mode     19.00000     Range                   44.00000
+                                                       Interquartile Range     17.50000
+
+     Note: The mode displayed is the smallest of 2 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  9.604497    Pr > |t|    <.0001
+                                    Sign           M         8    Pr >= |M|   <.0001
+                                    Signed Rank    S        68    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        62.0
+                                                99%             62.0
+                                                95%             62.0
+                                                90%             60.0
+                                                75% Q3          41.5
+                                                50% Median      31.5
+                                                25% Q1          24.0
+                                                10%             19.0
+                                                5%              18.0
+                                                1%              18.0
+                                                0% Min          18.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               18         2        37         9
+                                               19        16        46         7
+                                               19         1        56        14
+                                               23        13        60        10
+                                               25        11        62        12
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  bmi
+
+                                                        Moments
+
+                            N                          16    Sum Weights                 16
+                            Mean                 30.14375    Sum Observations         482.3
+                            Std Deviation      5.50394873    Variance            30.2934517
+                            Skewness           0.87696556    Kurtosis            0.12873016
+                            Uncorrected SS     14992.7324    Corrected SS        454.401775
+                            Coeff Variation    18.2590047    Std Error Mean      1.37598718
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     30.14375     Std Deviation            5.50395
+                                 Median   28.39000     Variance                30.29345
+                                 Mode           .      Range                   19.43000
+                                                       Interquartile Range      7.57500
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t    21.907    Pr > |t|    <.0001
+                                    Sign           M         8    Pr >= |M|   <.0001
+                                    Signed Rank    S        68    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max      42.130
+                                                99%           42.130
+                                                95%           42.130
+                                                90%           39.820
+                                                75% Q3        33.605
+                                                50% Median    28.390
+                                                25% Q1        26.030
+                                                10%           24.600
+                                                5%            22.700
+                                                1%            22.700
+                                                0% Min        22.700
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                            22.70         4     33.44         7
+                                            24.60        16     33.77         2
+                                            25.74         6     34.40        13
+                                            25.84        10     39.82        14
+                                            26.22        11     42.13        15
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  children
+
+                                                        Moments
+
+                            N                          16    Sum Weights                 16
+                            Mean                   0.6875    Sum Observations            11
+                            Std Deviation      1.07819293    Variance                1.1625
+                            Skewness           1.44891692    Kurtosis            0.89355436
+                            Uncorrected SS             25    Corrected SS           17.4375
+                            Coeff Variation    156.828063    Std Error Mean      0.26954823
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.687500     Std Deviation            1.07819
+                                 Median   0.000000     Variance                 1.16250
+                                 Mode     0.000000     Range                    3.00000
+                                                       Interquartile Range      1.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  2.550564    Pr > |t|    0.0222
+                                    Sign           M         3    Pr >= |M|   0.0313
+                                    Signed Rank    S      10.5    Pr >= |S|   0.0313
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           3
+                                                99%                3
+                                                95%                3
+                                                90%                3
+                                                75% Q3             1
+                                                50% Median         0
+                                                25% Q1             0
+                                                10%                0
+                                                5%                 0
+                                                1%                 0
+                                                0% Min             0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        15         1         7
+                                                0        14         1        16
+                                                0        13         2         9
+                                                0        12         3         3
+                                                0        11         3         8
+

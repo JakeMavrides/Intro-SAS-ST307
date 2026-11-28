@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_ica3_hatecrimes_rename",
+  "source_file": "ICAs/ICA 3 - Full Code by Liz.sas",
+  "source_blob_sha": "e641b0369ac75b22bca8e466ff5a974bbf03a3c2",
+  "source_commit": "ffbcf3779cc2820cb8268ba37c09384d3a8aa990",
+  "notes": "ICA 3: RENAME of var1-var11 and PROC PRINT; the tsv import replaced by inline stand-in data"
+}
